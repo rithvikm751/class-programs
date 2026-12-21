@@ -26,3 +26,4 @@ swap_ref(&x,&y);
 printf("Bed number after swaping using cal by reference \n");
 printf("Bed1=%d\t\t,Bed2=%d\n",x,y);
 }
+
