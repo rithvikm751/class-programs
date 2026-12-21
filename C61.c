@@ -1,7 +1,5 @@
-
 #include <stdio.h>
 #define PI 3.14
-// Function to calculate area
 float area(float r)
 {
 return PI * r * r;
