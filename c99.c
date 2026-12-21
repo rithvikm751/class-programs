@@ -12,7 +12,6 @@ for(j=0;j<q;j++)
 scanf("%d",&a[i][j]);
 }
 }
-
 printf("enter the element of matrix b");
 for(i=0;i<p;i++)
 {
@@ -21,7 +20,6 @@ for(j=0;j<q;j++)
 scanf("%d",&b[i][j]);
 }
 }
-
 printf("addition");
 for(i=0;i<p;i++)
 {
